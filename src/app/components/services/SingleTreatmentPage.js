@@ -1,21 +1,35 @@
 "use client";
 import { motion } from "framer-motion";
 import { CheckCircle, ArrowRight } from "lucide-react";
+import { useState } from "react";
+import BookAppointment from "../BookAppointment";
+import Image from "next/image";
 
 export default function SingleTreatmentPage({ title, description, benefits, steps, image }) {
+  const [showModal, setShowModal] = useState(false);
   return (
     <div className="bg-[#F4F9F9] min-h-screen">
     <div className="max-w-7xl mx-auto px-4 py-16">
       {/* Hero Section */}
       <div className="grid md:grid-cols-2 gap-10 items-center mb-16">
-        <motion.img
+        {/* <motion.img
           src={image}
           alt={title}
           className="rounded-3xl shadow-2xl w-full object-cover"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
+        /> */}
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+        <Image
+          src={image}
+          alt={title}
+          width={800}
+          height={600}
+          priority
+          className="rounded-3xl shadow-2xl object-cover w-full h-auto"
         />
+        </motion.div>
         <motion.div
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
@@ -23,13 +37,15 @@ export default function SingleTreatmentPage({ title, description, benefits, step
         >
           <h1 className="text-5xl font-extrabold mb-6 leading-tight text-[#0E4D64]">{title}</h1>
           <p className="text-lg text-gray-600 leading-relaxed mb-8">{description}</p>
-          <a
+          {/* <a
             href="/contact"
             className="inline-flex items-center px-6 py-3 bg-[#01A7C2] text-white rounded-full font-medium shadow-lg hover:bg-[#0E4D64] transition"
           >
             Book a Consultation <ArrowRight className="ml-2" size={18} />
-          </a>
+          </a> */}
+         <BookAppointment />
         </motion.div>
+        {showModal && <BookAppointment />}
       </div>
 
       {/* Benefits Section */}
@@ -87,12 +103,13 @@ export default function SingleTreatmentPage({ title, description, benefits, step
         <p className="text-gray-600 mb-6">
           Schedule your consultation today and see if {title} is right for you.
         </p>
-        <a
+        {/* <a
           href="/contact"
           className="inline-flex items-center px-6 py-3 bg-[#01A7C2] text-white rounded-full font-medium shadow-lg hover:bg-[#0E4D64] transition"
         >
           Book Now <ArrowRight className="ml-2" size={18} />
-        </a>
+        </a> */}
+        <BookAppointment />
       </div>
     </div>
     </div>

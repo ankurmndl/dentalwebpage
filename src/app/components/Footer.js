@@ -33,11 +33,11 @@ export default function Footer() {
           <ul className="space-y-2 text-sm text-teal-800">
             <li className="flex items-start gap-2">
               <MapPin className="w-4 h-4 mt-1" />
-              <span>Esthetix Dental, Bariatu Rd, Ranchi</span>
+              <span>Esthetix Dental, Near Mall of Ranchi, Ranchi</span>
             </li>
             <li className="flex items-center gap-2">
               <Phone className="w-4 h-4" />
-              <a href="tel:+919999999999" className="hover:text-teal-600">+91 99999 99999</a>
+              <a href="tel:+919999999999" className="hover:text-teal-600">+91 7677279977</a>
             </li>
             <li className="flex items-center gap-2">
               <Mail className="w-4 h-4" />

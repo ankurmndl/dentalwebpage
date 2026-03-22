@@ -13,7 +13,7 @@ export default function AboutSection() {
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold text-teal-900 mb-4"
         >
-          Meet Dr. Arunima Mukherjee
+          About Dr. Arunima Mukherjee
         </motion.h2>
 
         <motion.p
@@ -23,7 +23,7 @@ export default function AboutSection() {
           viewport={{ once: true }}
           className="text-lg text-gray-700 mb-6 leading-relaxed"
         >
-          With over a decade of experience in cosmetic and implant dentistry, Dr. Arunima blends advanced clinical skill with a passion for compassionate care. She believes every smile is personal — and every patient deserves the best.
+          With over two decade of experience in cosmetic and implant dentistry, Dr. Arunima blends advanced clinical skill with a passion for compassionate care. She believes every smile is personal — and every patient deserves the best.
         </motion.p>
 
         <motion.div

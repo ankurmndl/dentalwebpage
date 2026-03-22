@@ -6,6 +6,9 @@ import { usePathname } from 'next/navigation';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import FAQAccordion from './FAQAccordion';
+import BookAppointment from '../BookAppointment';
+// import BookAppointment from '@/components/BookAppointment';
+
 
 // export default function SingleServicePage({ title, description, image, benefits, schema, faq }) {
 export default function SingleServicePage({ title, description, image, benefits, schema, faq, treatments, learnMore }) {
@@ -411,7 +414,7 @@ export default function SingleServicePage({ title, description, image, benefits,
       </main>
 
       {/* Call-to-Action */}
-      <section className="bg-teal-50 py-14 px-4 mt-10">
+      {/* <section className="bg-teal-50 py-14 px-4 mt-10">
         <div className="max-w-3xl mx-auto text-center">
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
@@ -431,7 +434,25 @@ export default function SingleServicePage({ title, description, image, benefits,
             Schedule Your Appointment
           </Link>
         </div>
-      </section>
+      </section> */}
+      <section className="bg-teal-50 py-14 px-4 mt-10">
+        <div className="max-w-3xl mx-auto text-center">
+        <motion.h3
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="text-2xl md:text-3xl font-bold text-teal-900 mb-4"
+        >
+          Ready for a confident smile?
+        </motion.h3>
+        <p className="text-lg text-gray-700 mb-6">
+          Book a consultation with Dr. Arunima Mukherjee and discover the best version of your smile.
+        </p>
+
+        {/* Appointment Modal Trigger */}
+        <BookAppointment/>
+      </div>
+    </section>
     </>
   );
 }

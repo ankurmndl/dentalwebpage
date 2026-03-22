@@ -171,31 +171,31 @@ import Link from 'next/link';
 const services = [
   {
     title: 'Cosmetic Dentistry',
-    image: '/images/services/cosmetic.webp',
+    image: '/images/services/cosmetic3.webp',
     description: 'Transform your smile with veneers, whitening, and aesthetic bonding crafted to your unique look.',
     alt: 'Cosmetic Dentistry smile makeover',
-    link: '/services/cosmetic',
+    link: '/services/cosmetic-dentistry',
   },
   {
     title: 'Dental Implants',
-    image: '/images/services/implants.webp',
+    image: '/images/services/implants3.webp',
     description: 'Permanently replace missing teeth with titanium-rooted implants for natural look and function.',
     alt: 'Dental Implants full mouth restoration',
-    link: '/services/implants',
+    link: '/services/dental-implants',
   },
   {
     title: 'Preventive Care',
     image: '/images/services/preventive.webp',
     description: 'Personalized cleanings, exams, and digital X-rays to keep your smile healthy long-term.',
     alt: 'Preventive dental checkups and cleanings',
-    link: '/services/preventive',
+    link: '/services/preventive-dentistry',
   },
   {
     title: 'Pediatric Dentistry',
     image: '/images/services/pediatric.webp',
     description: 'Gentle, child-friendly care that helps kids build lifelong trust in dentistry.',
     alt: 'Pediatric dental care for children',
-    link: '/services/pediatric',
+    link: '/services/pediatric-dentistry',
   },
 ];
 
